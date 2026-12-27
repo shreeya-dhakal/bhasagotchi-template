@@ -45,7 +45,7 @@ Free to build, modify, and gift for **personal, non-commercial use** — commerc
 
 - **Firmware & tools (`*.ino`, `*.h`, `build.sh`, `tools/`):** `PolyForm-Noncommercial-1.0.0` (https://polyformproject.org/licenses/noncommercial/1.0.0/)
 - **Docs, wiring diagrams & 3D case files (`docs/`, `*.scad`, `*.stl`):** `CC BY-NC-SA 4.0` (https://creativecommons.org/licenses/by-nc-sa/4.0/)
-- **Brand & character art (`Bhasagotchi` / `भाषाgotchi`, `Churpi` sprites):** All Rights Reserved
+- **Original character art (`Churpi` sprites):** All Rights Reserved (excluded from this template)
 
 See [LICENSE](./LICENSE) for full details.
 
