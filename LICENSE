@@ -1,0 +1,40 @@
+# Dual License Notice — Bhasagotchi Firmware Template
+
+Copyright (c) 2026 Shreeya (signedbysd). All rights reserved.
+
+This project uses different terms for code, physical/documentation files, and
+brand assets so makers can learn and build one for personal use without
+authorizing commercial cloning or resale.
+
+## 1. Firmware, Scripts & Tools (`*.ino`, `*.h`, `build.sh`, `tools/`)
+Licensed under the **PolyForm Noncommercial License 1.0.0**
+SPDX-License-Identifier: `PolyForm-Noncommercial-1.0.0`
+Canonical license text: https://polyformproject.org/licenses/noncommercial/1.0.0/
+
+- **Permitted:** Viewing, modifying, learning from, and building this project
+  for personal, educational, hobby, or non-commercial gifting purposes.
+- **Not permitted:** Commercial use, manufacturing for sale, reselling flashed
+  devices, or offering paid products/services based on this code without a
+  separate written license from the copyright holder.
+
+*(Before publishing publicly, you may replace this reference section with the
+full text downloaded from https://polyformproject.org/licenses/noncommercial/1.0.0/.)*
+
+## 2. Documentation, Wiring Diagrams & 3D Case Files (`docs/`, `*.scad`, `*.stl`)
+Licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International (CC BY-NC-SA 4.0)**
+SPDX-License-Identifier: `CC-BY-NC-SA-4.0`
+Canonical license text: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+- Personal prints, builds, and non-commercial remixes are welcome with credit.
+- Commercial use and selling prints/kits/files are not permitted.
+- Any remixes must be shared under the same non-commercial terms.
+
+## 3. Brand Assets & Original Character Art
+The names **Bhasagotchi** / **भाषाgotchi**, logos, and all original **Churpi**
+pixel art and character assets are **All Rights Reserved** and are excluded
+from this template repository.
+
+## 4. Commercial Licensing & V2
+A commercial V2 is in development. For commercial licensing inquiries, contact
+the copyright holder directly.

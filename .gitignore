@@ -1,0 +1,17 @@
+# Simulator output: regenerate with ./build.sh sim
+tools/sim/out/
+tools/sim/sim
+tools/sim/shim/glcdfont_sim.h
+
+# Local arduino-cli state
+libraries/
+
+__pycache__/
+*.pyc
+.DS_Store
+
+# agent worktrees
+.claude/
+
+# Host test binary, built by tools/test/run.sh
+tools/test/test

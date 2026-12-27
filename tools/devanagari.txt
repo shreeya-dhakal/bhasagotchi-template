@@ -1,0 +1,6 @@
+# Optional script bitmaps matching WORDS[] order and count (1 line per word).
+# Leave blank lines when unused; run: python3 tools/gen_devanagari.py
+
+
+
+

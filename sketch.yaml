@@ -1,0 +1,21 @@
+# Build profile. Pins the toolchain so the binary does not change under
+# you when a core or library updates.
+#
+#   arduino-cli compile --profile xiao
+#   arduino-cli compile --profile xiao --upload -p /dev/cu.usbmodemXXXX
+#
+# The board options matter as much as the versions: PSRAM=opi is what
+# puts the 134KB framebuffer in external RAM, and config.h refuses to
+# build without it.
+
+profiles:
+  xiao:
+    notes: Seeed XIAO ESP32S3, Waveshare 1.69in ST7789V2, OPI PSRAM
+    fqbn: esp32:esp32:XIAO_ESP32S3:PSRAM=opi,FlashSize=8M,PartitionScheme=default_8MB,USBMode=hwcdc,CDCOnBoot=default
+    platforms:
+      - platform: esp32:esp32 (3.3.11)
+        platform_index_url: https://espressif.github.io/arduino-esp32/package_esp32_index.json
+    libraries:
+      - GFX Library for Arduino (1.6.8)
+
+default_profile: xiao
